@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0;url=calendar-alarm://">
+    <title>Open Calendar Alarm</title>
+    <link rel="icon" type="image/png" href="https://axelgreen.github.io/calendar-alarm-landing/favicon.png" sizes="32x32">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body, html {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: #fff;
+        }
+
+        .container {
+            text-align: center;
+            padding: 1.5em;
+        }
+
+        .logo {
+            display: block;
+            margin: 0 auto 1em;
+            width: 96px;
+            height: 96px;
+            border-radius: 20px;
+        }
+
+        h1 {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 0.4em;
+        }
+
+        p {
+            font-size: 1.05em;
+            color: #555;
+            margin-bottom: 1.8em;
+        }
+
+        .open-button,
+        .app-store-link {
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .open-button {
+            padding: 0.8em 1.5em;
+            font-size: 1em;
+            color: #fff;
+            background-color: #007aff;
+            border-radius: 5px;
+            margin-bottom: 1em;
+        }
+
+        .open-button:hover {
+            background-color: #005bb5;
+        }
+
+        .app-store-link {
+            color: #007aff;
+            font-size: 1em;
+        }
+
+        .app-store-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://axelgreen.github.io/calendar-alarm-landing/logo.png" alt="Calendar Alarm" class="logo">
+        <h1>Calendar Alarm</h1>
+        <p>Opening the app…</p>
+        <a class="open-button" href="calendar-alarm://">Open Calendar Alarm</a>
+        <br>
+        <a class="app-store-link" href="https://apps.apple.com/us/app/calendar-alarm/id6737744058">Download on the App Store</a>
+    </div>
+    <script>
+        window.location.href = "calendar-alarm://";
+    </script>
+</body>
+</html>
